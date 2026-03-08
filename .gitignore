@@ -1,0 +1,25 @@
+# Binaries
+fpbrowser
+fpbrowser_*
+
+# Data files (SQLite databases)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Frontend build artifacts
+client/node_modules/
+client/dist/
+
+# Go build cache
+backend/vendor/
+
+# Screenshots
+*.webp
+*.png
+
+# Misc
+.env
+*.log
+nohup.out
+write_css.py
